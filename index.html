@@ -3,181 +3,365 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prabir Datta | Java Backend Technology</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for Icons -->
+    <title>Prabir Datta | Senior Java Backend Engineer | Spring Boot, Microservices, Kafka</title>
+    <meta name="description" content="Prabir Datta is a Senior Java Backend Engineer with 11+ years of experience in Java, Spring Boot, Microservices, REST APIs, Apache Kafka, Docker, Kubernetes and PostgreSQL.">
+    <meta name="keywords" content="Java Developer, Senior Software Engineer, Backend Engineer, Java, Python, Spring Boot, Spring Framework, FastAPI, RESTful APIs, Microservices, Distributed Systems, Event-Driven Architecture, Apache Kafka, Performance Tuning, Unit Testing, Microsoft Azure, Azure Kubernetes Service, AKS, Google Cloud Platform, GCP, Compute Engine, Google Cloud Storage, Cloud SQL, Cloud Billing, Cloud Cost Optimization, Cloud Migration, Docker, Kubernetes, CI/CD, Jenkins, Ansible, Configuration Management, Site Reliability Engineering, SRE, Application Monitoring, PostgreSQL, SQL, SQL Query Optimization, Data Modeling, Nginx, SSL/TLS, Authentication, Rate Limiting, Payment Gateway Integration, Design Patterns, Stakeholder Management, Presales, FinTech">
+    <meta name="author" content="Prabir Datta">
+    <meta name="theme-color" content="#c8643b">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!--Use Devicon (Best if you want the official Spring Boot logo)-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Prabir Datta",
+      "jobTitle": "Senior Java Backend Engineer",
+      "url": "https://pdatta.in",
+      "sameAs": ["https://in.linkedin.com/in/dattaprabir", "https://github.com/prabsrock"],
+      "worksFor": { "@type": "Organization", "name": "EasyShop", "url": "https://poponell.com", "description": "SaaS startup founded by Prabir Datta" },
+      "knowsAbout": ["Java", "Python", "Spring Boot", "FastAPI", "Microservices", "REST API", "Apache Kafka", "Docker", "Kubernetes", "CI/CD", "Jenkins", "Ansible", "Microsoft Azure", "Azure Kubernetes Service", "Google Cloud Platform", "PostgreSQL", "SQL", "Distributed Systems", "Site Reliability Engineering", "Payment Gateway Integration"]
+    }
+    </script>
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-    <!-- Header / Nav -->
-    <nav id="navbar">
-        <div class="logo">Prabir<span>.dev</span></div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="burger">
-            <div class="line1"></div>
-            <div class="line2"></div>
-            <div class="line3"></div>
-        </div>
-    </nav>
+    <!-- Decorative background shapes -->
+    <div class="bg-shapes" aria-hidden="true">
+        <span class="shape s1"></span>
+        <span class="shape s2"></span>
+        <span class="shape s3"></span>
+    </div>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm <span>Prabir Datta</span></h1>
-            <h3>Java Backend Technology Stack Developer</h3>
-            <p>Passionate about building robust, scalable backend applications using Java and Spring Boot.</p>
-            <div class="hero-btns">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+    <!-- Navigation -->
+    <header id="navbar">
+        <nav class="nav container">
+            <a href="#home" class="logo">Prabir<span>.dev</span></a>
+            <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero container">
+            <div>
+                <p class="eyebrow reveal">Hello, welcome to my page 👋</p>
+                <h1 class="reveal">I'm <span class="accent">Prabir Datta</span></h1>
+                <h2 class="hero-role reveal">Senior Java Backend Engineer</h2>
+                <p class="hero-lead reveal">
+                    I build reliable and scalable backend systems with <strong>Java</strong>,
+                    <strong>Spring Boot</strong> and <strong>Microservices</strong>.
+                    I have more than 11 years of experience, and I enjoy turning
+                    difficult problems into simple software that works well.
+                </p>
+                <div class="hero-btns reveal">
+                    <a href="#experience" class="btn btn-primary">See My Experience</a>
+                    <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+                </div>
+                <ul class="hero-facts reveal">
+                    <li><strong>11+</strong><span>Years of experience</span></li>
+                    <li><strong>4</strong><span>Companies</span></li>
+                    <li><strong>1</strong><span>SaaS business</span></li>
+                </ul>
             </div>
-        </div>
-    </section>
 
-    <!-- About Section -->
-    <section id="about" class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-flex">
-            <div class="about-text">
-                <p>I am a Software Engineer with 11+ years of experience in building scalable distributed microservice applications using the 
-                    <strong>Java Backend Technology Stack (Java | Spring Boot | Kubernetes | Docker | Kafka)</strong>.</p>
-                <br>
-                    <p>Proficient in REST APIs, PostgreSQL, Design Patterns and Stakeholder Management, 
-                    I have a strong understanding of modern web development practices including authentication, 
-                    VPS deployment, Nginx, Firewall, Rate Limiting, SSL/HTTPS.</p>
-                <!-- <a href="https://drive.google.com/file/d/1vNWNKWhXUXgzQ8ENs0pIEpKhGoAZ_kLV/view?usp=drive_link" class="btn btn-primary download-cv">Download Resume <i class="fas fa-download"></i></a> -->
+            <div class="hero-visual" aria-hidden="true">
+                <div class="stack">
+                    <!-- Terminal (back layer) -->
+                    <div class="terminal">
+                        <div class="win-bar"><span></span><span></span><span></span><em>terminal</em></div>
+                        <pre class="term-body"><span class="ln" style="--i:14"><b class="t-p">$</b> ./mvnw spring-boot:run</span>
+<span class="ln" style="--i:16"><b class="t-ok">&#10003;</b> Started OrderService in 2.1s</span>
+<span class="ln" style="--i:17"><b class="t-ok">&#10003;</b> Connected to Kafka</span>
+<span class="ln" style="--i:18"><b class="t-ok">&#10003;</b> PostgreSQL ready</span></pre>
+                    </div>
+
+                    <!-- Code editor (front layer) -->
+                    <div class="editor">
+                        <div class="win-bar"><span></span><span></span><span></span><em>OrderController.java</em></div>
+                        <pre class="code"><span class="ln" style="--i:1"><b class="c-an">@RestController</b></span>
+<span class="ln" style="--i:2"><b class="c-an">@RequestMapping</b>(<b class="c-st">"/api/orders"</b>)</span>
+<span class="ln" style="--i:3"><b class="c-kw">class</b> <b class="c-ty">OrderController</b> {</span>
+<span class="ln" style="--i:4"><b class="c-cm">  // service + kafka injected</b></span>
+<span class="ln" style="--i:5"> </span>
+<span class="ln" style="--i:6"><b class="c-an">  @PostMapping</b></span>
+<span class="ln" style="--i:7">  <b class="c-ty">ResponseEntity</b>&lt;<b class="c-ty">Order</b>&gt; <b class="c-fn">create</b>(</span>
+<span class="ln" style="--i:8">      <b class="c-an">@RequestBody</b> <b class="c-ty">Order</b> order) {</span>
+<span class="ln" style="--i:9">    <b class="c-kw">var</b> saved = service.<b class="c-fn">save</b>(order);</span>
+<span class="ln" style="--i:10">    kafka.<b class="c-fn">send</b>(<b class="c-st">"orders"</b>, saved);</span>
+<span class="ln" style="--i:11">    <b class="c-kw">return</b> <b class="c-ty">ResponseEntity</b>.<b class="c-fn">ok</b>(saved);</span>
+<span class="ln" style="--i:12">  }</span>
+<span class="ln" style="--i:13">}<i class="caret"></i></span></pre>
+                    </div>
+
+                    <!-- Floating badges (front-most layer) -->
+                    <div class="float-badge fb-1"><i class="devicon-spring-original"></i> Spring Boot</div>
+                    <div class="float-badge fb-2"><i class="devicon-kubernetes-plain"></i> Microservices</div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="bg-light">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+        <!-- Tech stack strip (two rows; script.js clones each row for a seamless loop) -->
+        <section class="stack-strip" aria-label="Technology stack">
+            <p class="strip-title">My technology stack</p>
+
+            <!-- Row 1: Backend & Data -->
+            <div class="marquee">
+                <ul class="marquee-track">
+                    <li><i class="devicon-java-plain colored"></i> Java</li>
+                    <li><i class="devicon-spring-original colored"></i> Spring Boot</li>
+                    <li><i class="devicon-python-plain colored"></i> Python</li>
+                    <li><i class="devicon-fastapi-plain colored"></i> FastAPI</li>
+                    <li><i class="fas fa-diagram-project"></i> Microservices</li>
+                    <li><i class="fas fa-plug"></i> REST APIs</li>
+                    <li><i class="fas fa-credit-card"></i> Payment Gateway Integration</li>
+                    <li><i class="devicon-apachekafka-original"></i> Apache Kafka</li>
+                    <li><i class="devicon-postgresql-plain colored"></i> PostgreSQL</li>
+                    <li><i class="fas fa-database"></i> SQL</li>
+                    <li><i class="fas fa-cloud"></i> Cloud SQL</li>
+                    <li><i class="fas fa-bucket"></i> Google Cloud Storage</li>
+                    <li><i class="devicon-sqlite-plain colored"></i> SQLite</li>
+                    <li><i class="fas fa-shapes"></i> Design Patterns</li>
+                    <li><i class="devicon-android-plain colored"></i> Android</li>
+                </ul>
+            </div>
+
+            <!-- Row 2: Cloud, DevOps & Security -->
+            <div class="marquee marquee-reverse">
+                <ul class="marquee-track">
+                    <li><i class="devicon-docker-plain colored"></i> Docker</li>
+                    <li><i class="devicon-kubernetes-plain colored"></i> Kubernetes</li>
+                    <li><i class="devicon-azure-plain colored"></i> Azure (AKS)</li>
+                    <li><i class="fas fa-arrows-spin"></i> CI/CD</li>
+                    <li><i class="devicon-jenkins-plain colored"></i> Jenkins</li>
+                    <li><i class="devicon-ansible-plain colored"></i> Ansible</li>
+                    <li><i class="fas fa-cloud-arrow-up"></i> Render (PaaS)</li>
+                    <li><i class="devicon-googlecloud-plain colored"></i> GCP Compute Engine</li>
+                    <li><i class="fas fa-file-invoice-dollar"></i> GCP Cloud Billing</li>
+                    <li><i class="fas fa-heart-pulse"></i> Site Reliability Engineering</li>
+                    <li><i class="devicon-nginx-original colored"></i> Nginx</li>
+                    <li><i class="fas fa-lock"></i> SSL/TLS &amp; HTTPS</li>
+                    <li><i class="fas fa-key"></i> Authentication</li>
+                    <li><i class="fas fa-gauge-high"></i> Rate Limiting</li>
+                    <li><i class="fas fa-shield-halved"></i> Firewall</li>
+                    <li><i class="fas fa-server"></i> VPS Deployment</li>
+                    <li><i class="devicon-git-plain colored"></i> Git</li>
+                    <li><i class="devicon-github-original"></i> GitHub</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section container">
+            <div class="section-head reveal">
+                <p class="eyebrow">About Me</p>
+                <h2>Backend engineer who cares about people and quality</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I am a <strong>Senior Software Engineer</strong> with over 11 years of experience.
+                        I design and build <strong>distributed microservice applications</strong> using
+                        Java, Spring Boot, Apache Kafka, Docker and Kubernetes.
+                    </p>
+                    <p>
+                        I have worked at <strong>Dell Technologies</strong>, <strong>Sage Intacct</strong> and
+                        <strong>Envestnet | Yodlee</strong>. At Dell, I worked on backend services,
+                        <strong>CI/CD</strong>, cloud and <strong>Site Reliability Engineering (SRE)</strong>. Today, I also run my own
+                        SaaS startup, <strong>EasyShop</strong>
+                        (<a href="https://poponell.com" target="_blank" rel="noopener" class="inline-link">poponell.com</a>).
+                    </p>
+                    <p>
+                        I like clean code, clear communication and good teamwork. I am comfortable
+                        working with stakeholders. I listen to their needs and turn them into simple,
+                        solid technical solutions.
+                    </p>
+                    <!-- <a href="https://drive.google.com/file/d/1vNWNKWhXUXgzQ8ENs0pIEpKhGoAZ_kLV/view?usp=drive_link" class="btn btn-primary">Download Resume <i class="fas fa-download"></i></a> -->
+                </div>
+                <ul class="about-cards">
+                    <li class="card tilt reveal">
+                        <i class="fas fa-diagram-project"></i>
+                        <h3>Microservices</h3>
+                        <p>Scalable services with Spring Boot, REST APIs and event-driven design with Kafka.</p>
+                    </li>
+                    <li class="card tilt reveal">
+                        <i class="fas fa-server"></i>
+                        <h3>Reliability</h3>
+                        <p>SRE mindset: CI/CD with Jenkins and Docker, AKS monitoring and faster, safer releases.</p>
+                    </li>
+                    <li class="card tilt reveal">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Collaboration</h3>
+                        <p>Stakeholder management and clear talk between business and technical teams.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section container">
+            <div class="section-head reveal">
+                <p class="eyebrow">Skills</p>
+                <h2>Technical skills</h2>
+            </div>
             <div class="skills-grid">
-                <div class="skill-card"><i class="devicon-java-plain"></i><h3>Java</h3></div>
-                <div class="skill-card"><i class="devicon-spring-original"></i><h3>Srping Boot</h3></div>
-                <div class="skill-card"><i class="devicon-docker-plain colored"></i><h3>Docker</h3></div>
-                <div class="skill-card"><i class="fas fa-database"></i><h3>PostgreSQL</h3></div>
-                <div class="skill-card"><i class="devicon-kubernetes-plain colored"></i><h3>Kubernetes</h3></div>
-                <div class="skill-card"><i class="devicon-apachekafka-original"></i><h3>Apache Kafka</h3></div>
-                <div class="skill-card"><i class="fab fa-git-alt"></i><h3>Git & GitHub</h3></div>
-                <div class="skill-card"><i class="fas fa-laptop-code"></i><h3>Responsive Web App</h3></div>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-code"></i> Languages &amp; Frameworks</h3>
+                    <ul class="chips">
+                        <li>Java</li><li>Python</li><li>Spring Boot</li><li>Spring Framework</li>
+                        <li>FastAPI</li><li>RESTful APIs</li><li>Design Patterns</li>
+                        <li>Unit Testing</li><li>Automated Testing</li><li>Android</li>
+                    </ul>
+                </article>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-cubes"></i> Architecture</h3>
+                    <ul class="chips">
+                        <li>Microservices</li><li>Distributed Systems</li><li>Event-Driven Architecture</li>
+                        <li>Apache Kafka</li><li>Scalability</li><li>Performance Tuning</li>
+                    </ul>
+                </article>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-cloud"></i> Cloud Platforms</h3>
+                    <ul class="chips">
+                        <li>Microsoft Azure</li><li>Azure Kubernetes Service (AKS)</li>
+                        <li>Google Cloud Platform (GCP)</li><li>Compute Engine</li><li>Cloud Billing</li>
+                        <li>Cloud Cost Optimization</li><li>Cloud Migration</li><li>Render (PaaS)</li>
+                    </ul>
+                </article>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-gears"></i> DevOps &amp; SRE</h3>
+                    <ul class="chips">
+                        <li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Jenkins</li>
+                        <li>Ansible</li><li>Configuration Management</li>
+                        <li>Site Reliability Engineering (SRE)</li><li>Application Monitoring</li>
+                        <li>VPS Deployment</li><li>Git</li><li>GitHub</li>
+                    </ul>
+                </article>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-database"></i> Databases &amp; Storage</h3>
+                    <ul class="chips">
+                        <li>PostgreSQL</li><li>SQL</li><li>SQL Query Optimization</li>
+                        <li>Cloud SQL</li><li>Google Cloud Storage (GCS)</li>
+                        <li>Data Modeling</li><li>SQLite</li>
+                    </ul>
+                </article>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-shield-halved"></i> Security &amp; Integrations</h3>
+                    <ul class="chips">
+                        <li>Authentication</li><li>SSL/TLS &amp; HTTPS</li><li>Nginx</li>
+                        <li>Rate Limiting</li><li>Firewall</li><li>Payment Gateway Integration</li>
+                    </ul>
+                </article>
+                <article class="skill-group card tilt reveal">
+                    <h3><i class="fas fa-people-group"></i> Business &amp; Soft Skills</h3>
+                    <ul class="chips">
+                        <li>Stakeholder Management</li><li>Presales</li><li>Requirements Analysis</li>
+                        <li>Cloud ERP (Sage Intacct)</li><li>FinTech</li><li>Problem Solving</li>
+                        <li>Communication</li><li>Ownership</li>
+                    </ul>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="container">
-        <h2 class="section-title">Latest Projects</h2>
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card">
-                <div class="proj-img-placeholder">Enrollment App</div>
-                <div class="proj-content">
-                    <h3>Dog Distribution System</h3>
-                    <p>Java backend stack application with CRUD operations, RESTful APIs, and PostgreSQL modeling.</p>
-                    <div class="proj-btns">
-                        <a href="https://dogmanagement-ystu.onrender.com/api/dogs" class="btn-sm">Live Demo</a>
-                        <a href="https://github.com/prabsrock/DogManagement.git" class="btn-sm git"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
-                </div>
+        <!-- Experience -->
+        <section id="experience" class="section container">
+            <div class="section-head reveal">
+                <p class="eyebrow">Experience</p>
+                <h2>Work experience</h2>
             </div>
-            <!-- Project 2 -->
-            <div class="project-card">
-                <div class="proj-img-placeholder">Game App</div>
-                <div class="proj-content">
-                    <h3>Mario Gaming App</h3>
-                    <p>Responsive android-based 2D running game with in-app SQLite storage.</p>
-                    <div class="proj-btns">
-                        <a href="" class="btn-sm"></a>
-                        <a href="https://github.com/prabsrock/Mario-Game.git" class="btn-sm git"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
-                </div>
-            </div>
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="proj-img-placeholder">News App</div>
-                <div class="proj-content">
-                    <h3>News Narration App</h3>
-                    <p>Integrated news API to fetch news articles and convert into engaging audio narrations.</p>
-                    <div class="proj-btns">
-                        <a href="" class="btn-sm"></a>
-                        <a href="https://github.com/prabsrock/Android_NewsApp.git" class="btn-sm git"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            <ol class="timeline">
+                <li class="timeline-item reveal">
+                    <article class="timeline-card card tilt featured">
+                        <div class="card-badges">
+                            <span class="date"><time datetime="2025">2025</time> &ndash; Present</span>
+                            <span class="badge"><i class="fas fa-rocket"></i> My Own Startup</span>
+                        </div>
+                        <h3>Founder and Owner, SaaS Platform</h3>
+                        <p class="company">EasyShop &middot; Eastern Zone, India</p>
+                        <ul class="duties">
+                            <li>Founded and run a <strong>SaaS platform</strong>, leading product, <strong>backend development</strong>, <strong>cloud deployment</strong> and customer relationships.</li>
+                        </ul>
+                        <a href="https://poponell.com" target="_blank" rel="noopener" class="site-link"><i class="fas fa-globe"></i> poponell.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </article>
+                </li>
+                <li class="timeline-item reveal">
+                    <article class="timeline-card card tilt">
+                        <span class="date"><time datetime="2018">2018</time></span>
+                        <h3>Senior Software Engineer, Site Reliability Engineering (SRE)</h3>
+                        <p class="company">Dell Technologies &middot; Remote</p>
+                        <ul class="duties">
+                            <li>Developed backend services and <strong>REST APIs</strong> with <strong>Java</strong> and <strong>Python (FastAPI)</strong>, improving API performance by 15% and scalability by 10%.</li>
+                            <li>Built <strong>CI/CD pipelines</strong> with <strong>Jenkins</strong> and <strong>Docker</strong>, increasing release frequency from weekly to daily.</li>
+                            <li>Automated configuration management with <strong>Ansible</strong> and <strong>Python</strong>, reducing manual configuration work by 40%.</li>
+                            <li>Monitored applications on <strong>Azure Kubernetes Service (AKS)</strong> and migrated services to <strong>Render</strong> cloud, reducing cloud costs by 25%.</li>
+                            <li>Optimized <strong>SQL queries</strong> from 2 seconds to 500 milliseconds, raised <strong>test coverage</strong> to 85% and contributed to the design, development and testing of <strong>Dell Secure Connect Gateway</strong>.</li>
+                        </ul>
+                    </article>
+                </li>
+                <li class="timeline-item reveal">
+                    <article class="timeline-card card tilt">
+                        <span class="date"><time datetime="2016">2016</time></span>
+                        <h3>Presales Engineer / Application Engineer</h3>
+                        <p class="company">Sage Intacct</p>
+                        <ul class="duties">
+                            <li>Partnered with US sales engineers to gather <strong>customer requirements</strong> and design custom solutions on the <strong>Sage Intacct cloud ERP</strong> platform and <strong>API</strong>.</li>
+                            <li>Developed <strong>internal tools</strong> for data fixes used by engineering teams and contributed to <strong>API and platform features</strong>.</li>
+                        </ul>
+                    </article>
+                </li>
+                <li class="timeline-item reveal">
+                    <article class="timeline-card card tilt">
+                        <span class="date"><time datetime="2014">2014</time></span>
+                        <h3>Software Engineer (promoted from Associate Software Engineer)</h3>
+                        <p class="company">Envestnet | Yodlee</p>
+                        <ul class="duties">
+                            <li>Developed <strong>financial data aggregation</strong> solutions for large global banks, including a <strong>wrapper</strong> to integrate a legacy agent with new agents.</li>
+                            <li>Resolved <strong>P1 production issues</strong> and maintained agent <strong>KPIs</strong> above 98%.</li>
+                        </ul>
+                    </article>
+                </li>
+            </ol>
+        </section>
 
-    <!-- Experience/Education Section -->
-    <section id="experience" class="bg-light">
-        <div class="container">
-            <h2 class="section-title">Timeline</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">2025</div>
-                    <div class="timeline-content">
-                        <h3>Online Business Owner | SaaS Platform</h3>
-                        <p>EasyShop, Eastern Zone, India</p>
-                    </div>
+        <!-- Contact -->
+        <section id="contact" class="section container">
+            <div class="contact-card card reveal">
+                <p class="eyebrow">Contact</p>
+                <h2>Let's work together</h2>
+                <p class="contact-lead">
+                    Are you looking for a Java backend engineer? I would be happy to hear from you.
+                    Send me a message and I will reply soon.
+                </p>
+                <div class="contact-actions">
+                    <a href="mailto:prabsrock@gmail.com" class="btn btn-primary"><i class="fas fa-envelope"></i> prabsrock@gmail.com</a>
+                    <a href="tel:+919538024664" class="btn btn-ghost"><i class="fas fa-phone"></i> +91 95380 24664</a>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2018</div>
-                    <div class="timeline-content">
-                        <h3>SRE | Software Senior Engineer</h3>
-                        <p>Dell | Dell EMC, Bangalore, India </p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2016</div>
-                    <div class="timeline-content">
-                        <h3>Application Engineer</h3>
-                        <p>Sage | Intacct, Bangalore, India</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2014</div>
-                    <div class="timeline-content">
-                        <h3>Software Engineer | Associated Software Engineer</h3>
-                        <p>Envestnet | Yodlee, Bangalore, India </p>
-                    </div>
+                <div class="socials">
+                    <a href="https://in.linkedin.com/in/dattaprabir" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/prabsrock" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/appstar.easyshop/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Contact Section -->
-    <section id="contact" class="container">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-flex" style="display: flex; justify-content: center; align-items: center;">
-            <div class="social-links" style="text-align: center;">
-                <h3>Contact Info</h3>
-                <p><i class="fas fa-envelope"></i> prabsrock@gmail.com</p>
-                <p><i class="fas fa-phone"></i> +91 9538024664</p>
-                <div class="icons">
-                    <a href="https://in.linkedin.com/in/dattaprabir"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/prabsrock"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/appstar.easyshop/"><i class="fab fa-instagram"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer>
-        <p>&copy; 2026 pdatta.in. All Rights Reserved.</p>
+        <p>&copy; <span id="year">2026</span> pdatta.in &middot; Made with care by Prabir Datta</p>
     </footer>
 
     <script src="script.js"></script>
